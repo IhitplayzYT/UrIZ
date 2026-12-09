@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ihitplayzyt/UrIZ/build/robotic_arm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

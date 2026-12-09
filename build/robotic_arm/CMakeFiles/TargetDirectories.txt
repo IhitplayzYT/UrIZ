@@ -1,0 +1,10 @@
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/uninstall.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/robotic_arm_uninstall.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/robotic_arm_node.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/test.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/edit_cache.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/rebuild_cache.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/list_install_components.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/install.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/install/local.dir
+/home/ihitplayzyt/UrIZ/build/robotic_arm/CMakeFiles/install/strip.dir

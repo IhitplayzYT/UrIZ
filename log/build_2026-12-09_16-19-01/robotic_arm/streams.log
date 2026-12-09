@@ -1,0 +1,63 @@
+[0.025s] Invoking command in '/home/ihitplayzyt/UrIZ/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ihitplayzyt/UrIZ/src/robotic_arm -DCMAKE_INSTALL_PREFIX=/home/ihitplayzyt/UrIZ/install/robotic_arm
+[0.182s] -- The C compiler identification is GNU 15.2.0
+[0.340s] -- The CXX compiler identification is GNU 15.2.0
+[0.360s] -- Detecting C compiler ABI info
+[0.510s] -- Detecting C compiler ABI info - done
+[0.538s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.540s] -- Detecting C compile features
+[0.541s] -- Detecting C compile features - done
+[0.569s] -- Detecting CXX compiler ABI info
+[0.744s] -- Detecting CXX compiler ABI info - done
+[0.788s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.788s] -- Detecting CXX compile features
+[0.790s] -- Detecting CXX compile features - done
+[0.820s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[1.615s] -- Found rclcpp: 32.0.3 (/opt/ros/lyrical/share/rclcpp/cmake)
+[1.726s] -- Found rosidl_generator_c: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_c/cmake)
+[1.759s] -- Found rosidl_generator_cpp: 5.2.1 (/opt/ros/lyrical/share/rosidl_generator_cpp/cmake)
+[1.814s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.850s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.003s] -- Found rmw_implementation_cmake: 7.10.2 (/opt/ros/lyrical/share/rmw_implementation_cmake/cmake)
+[2.011s] -- Found rmw_fastrtps_cpp: 9.4.10 (/opt/ros/lyrical/share/rmw_fastrtps_cpp/cmake)
+[2.087s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.233s] -- Found rclcpp_action: 32.0.3 (/opt/ros/lyrical/share/rclcpp_action/cmake)
+[2.325s] -- Found std_msgs: 5.9.3 (/opt/ros/lyrical/share/std_msgs/cmake)
+[2.352s] -- Found std_srvs: 5.9.3 (/opt/ros/lyrical/share/std_srvs/cmake)
+[2.382s] -- Found sensor_msgs: 5.9.3 (/opt/ros/lyrical/share/sensor_msgs/cmake)
+[2.460s] -- Found trajectory_msgs: 5.9.3 (/opt/ros/lyrical/share/trajectory_msgs/cmake)
+[2.497s] -- Found control_msgs: 6.10.0 (/opt/ros/lyrical/share/control_msgs/cmake)
+[2.604s] -- Found moveit_msgs: 2.7.2 (/opt/ros/lyrical/share/moveit_msgs/cmake)
+[2.858s] -- Found moveit_ros_planning_interface: 2.15.2 (/opt/ros/lyrical/share/moveit_ros_planning_interface/cmake)
+[2.956s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.128s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.130s] -- Found Threads: TRUE
+[3.390s] -- Found tcb_span: 2.0.3 (/opt/ros/lyrical/share/tcb_span/cmake)
+[3.406s] -- Found rclcpp_lifecycle: 32.0.3 (/opt/ros/lyrical/share/rclcpp_lifecycle/cmake)
+[4.221s] -- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)
+[4.438s] -- Added test 'lint_cmake' to check CMake code style
+[4.441s] -- Added test 'xmllint' to check XML markup files
+[4.444s] -- Configuring done (4.4s)
+[4.459s] -- Generating done (0.0s)
+[4.557s] -- Build files have been written to: /home/ihitplayzyt/UrIZ/build/robotic_arm
+[4.579s] Invoked command in '/home/ihitplayzyt/UrIZ/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ihitplayzyt/UrIZ/src/robotic_arm -DCMAKE_INSTALL_PREFIX=/home/ihitplayzyt/UrIZ/install/robotic_arm
+[4.580s] Invoking command in '/home/ihitplayzyt/UrIZ/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ihitplayzyt/UrIZ/build/robotic_arm -- -j12 -l12
+[4.670s] Invoked command in '/home/ihitplayzyt/UrIZ/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ihitplayzyt/UrIZ/build/robotic_arm -- -j12 -l12
+[4.688s] Invoking command in '/home/ihitplayzyt/UrIZ/build/robotic_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ihitplayzyt/UrIZ/build/robotic_arm
+[4.704s] -- Install configuration: ""
+[4.704s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/ament_index/resource_index/package_run_dependencies/robotic_arm
+[4.705s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/ament_index/resource_index/parent_prefix_path/robotic_arm
+[4.705s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/environment/ament_prefix_path.sh
+[4.705s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/environment/ament_prefix_path.dsv
+[4.705s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/environment/path.sh
+[4.706s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/environment/path.dsv
+[4.706s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/local_setup.bash
+[4.706s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/local_setup.fish
+[4.706s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/local_setup.sh
+[4.707s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/local_setup.zsh
+[4.707s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/local_setup.dsv
+[4.707s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/package.dsv
+[4.707s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/ament_index/resource_index/packages/robotic_arm
+[4.707s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/cmake/robotic_armConfig.cmake
+[4.707s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/cmake/robotic_armConfig-version.cmake
+[4.708s] -- Installing: /home/ihitplayzyt/UrIZ/install/robotic_arm/share/robotic_arm/package.xml
+[4.711s] Invoked command in '/home/ihitplayzyt/UrIZ/build/robotic_arm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ihitplayzyt/UrIZ/build/robotic_arm
